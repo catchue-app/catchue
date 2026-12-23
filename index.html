@@ -3,120 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff8ec">
-<title>Catchue — 色で、世界とあそぼう。</title>
-<meta name="description" content="見つけたものをステッカーに。友達とPURIでプリを撮ったり、好きな色を探してコラージュにしたりできるiPhoneアプリ。">
-<meta property="og:title" content="Catchue — 色で、世界とあそぼう。">
-<meta property="og:description" content="ステッカーハントで見つけたものを切り抜いて、友達とプリに。色探しの写真はコラージュに。">
+<meta name="theme-color" content="#ff93b4">
+<title>Catchue — ステッカーハント × PURI</title>
+<meta name="description" content="お気に入りを撮ってステッカーに。友だちとPURIで撮ったプリに、集めたステッカーを貼って一緒にデコできるiPhoneアプリ。">
+<meta property="og:title" content="Catchue — ステッカーハント × PURI">
+<meta property="og:description" content="ステッカーハントで集めたお気に入りを、友だちと撮ったプリに貼ろう。">
 <meta property="og:image" content="https://catchue-app.github.io/catchue/icon.png">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="style.css?v=app-screens2">
-<script src="home.js?v=app-screens2" defer></script>
+<link rel="stylesheet" href="home.css?v=1">
+<script src="home.js?v=redesign1" defer></script>
 </head>
 <body class="home">
-<div class="site-wrap">
-<header class="site-header">
+<header class="top">
   <a class="brand" href="./" aria-label="Catchue ホーム"><img src="assets/catchue-logo.webp" width="960" height="357" alt="Catchue"></a>
   <nav aria-label="メインナビゲーション"><a href="#how" data-i18n="navHow">あそびかた</a><a href="#features" data-i18n="navFeatures">できること</a><a href="mailto:catchue.app@gmail.com" data-i18n="navContact">お問い合わせ</a></nav>
 </header>
-<main class="home-main">
+<main>
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="eyebrow" data-i18n="eyebrow">ステッカーハント × PURI</p>
-      <h1 id="hero-title"><span data-i18n="title">撮って、貼って。</span><br><span class="play-word" data-i18n="titleAccent">プリに。</span></h1>
-      <p class="hero-description" data-i18n="description">お気に入りを撮って、自分だけのステッカーに。友達と撮ったプリに貼って、一緒に飾れます。</p>
-      <a class="button button-yellow" href="#how"><span data-i18n="discover">あそびかたを見る</span><span aria-hidden="true">↓</span></a>
-      <p class="release-note" data-i18n="release">iPhoneアプリ · ただいまテスト中</p>
+      <h1 id="hero-title"><span data-i18n="title">撮って、貼って。</span> <span data-i18n="titleAccent">プリに。</span></h1>
+      <p data-i18n="description">お気に入りを撮って、自分だけのステッカーに。友達と撮ったプリに貼って、一緒に飾れます。</p>
+      <p class="release" data-i18n="release">iPhoneアプリ・ただいまテスト中</p>
     </div>
-    <figure class="hero-preview">
-      <div class="hero-screens">
-        <a class="screen" href="assets/screens/puri-layout-ja.webp" target="_blank" rel="noopener" data-screen="puri-layout"><img src="assets/screens/puri-layout-ja.webp" width="780" height="1696" alt="PURIの入り口。水色のプリ機が表示されています。" data-alt="altBooth" fetchpriority="high"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <a class="screen" href="assets/screens/puri-editing-ja.webp" target="_blank" rel="noopener" data-screen="puri-editing"><img src="assets/screens/puri-editing-ja.webp" width="780" height="1696" alt="PURIの落書き画面。プリの下にペンやステッカーのツールが並んでいます。" data-alt="altPuriEdit" fetchpriority="high"><span class="screen-zoom" aria-hidden="true">↗</span></a>
+    <div class="hero-stage">
+      <div class="phone">
+        <video id="promo-video" src="assets/video/catchue-promo.mp4" poster="assets/video/catchue-promo.webp" width="720" height="1280" preload="none" muted loop playsinline controls aria-label="Catchueの紹介動画" data-label="promoLabel" aria-describedby="promo-description"></video>
+        <button class="play" id="promo-toggle" type="button" hidden aria-label="動画を止める"></button>
       </div>
-      <figcaption data-i18n="screenshotNote">Catchueの実画面。画像をタップすると拡大します。</figcaption>
-    </figure>
+      <img class="st s-camera" src="assets/home/camera.webp" width="542" height="525" alt="">
+      <img class="st s-cherry" src="assets/home/cherry.webp" width="512" height="506" alt="">
+      <img class="st s-donut" src="assets/home/donut.webp" width="281" height="247" alt="">
+      <img class="st s-soda" src="assets/home/soda.webp" width="542" height="542" alt="">
+      <img class="st s-star" src="assets/home/star.webp" width="289" height="280" alt="">
+      <img class="st s-sneaker" src="assets/home/sneaker.webp" width="541" height="490" alt="">
+    </div>
+    <p class="promo-note" data-i18n="promoNote">動画に音はありません。実際の画面と素材を組み合わせた紹介用の映像です。</p>
+    <p id="promo-description" hidden data-i18n="promoDescription">プリンを撮ってステッカーにし、友達とプリ機で撮影。ステッカーと落書きで飾った一枚が印刷されるまでの紹介動画。</p>
   </section>
 
-  <section class="how-section" id="how" aria-labelledby="how-title">
-    <h2 id="how-title" data-i18n="navHow">あそびかた</h2>
-    <article class="guide guide-sticker">
-      <div class="guide-copy">
-        <h3 data-i18n="stickerTitle">ステッカーハント</h3>
-        <ol>
-          <li data-i18n="stickerShoot">撮影画面でカメラのアイコンを選ぶと、ステッカーハントに。好きなものを撮ります。</li>
-          <li data-i18n="stickerSave">切り抜き結果を確認し、「保存」をタップ。ギャラリーの「Sticker」から選べます。</li>
-        </ol>
-        <p class="availability-note" data-i18n="availability">ステッカー機能は対応するテスト版で使えます。</p>
-      </div>
-      <div class="guide-screens">
-        <a class="screen" href="assets/screens/sticker-camera-ja.webp" target="_blank" rel="noopener" data-screen="sticker-camera"><img src="assets/screens/sticker-camera-ja.webp" width="780" height="1696" alt="ステッカーハントの撮影画面。上部にSTICKER HUNTINGと表示されています。" data-alt="altStickerCamera" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <figure class="device-example">
-          <a class="screen" href="assets/screens/sticker-cutout-device.webp" target="_blank" rel="noopener">
-            <img src="assets/screens/sticker-cutout-device.webp" width="588" height="1280" alt="ドライフラワーを白フチ付きで切り抜いた結果。画面の下に「プレビュー」と「保存」ボタンがあります。" data-alt="altStickerCutout" loading="lazy">
-            <span class="screen-zoom" aria-hidden="true">↗</span>
-          </a>
-          <figcaption data-i18n="deviceCutout">実機の切り抜き画面</figcaption>
-        </figure>
-      </div>
-    </article>
-    <article class="guide guide-puri">
-      <div class="guide-copy">
-        <h3 data-i18n="puriTitle">PURIでプリ</h3>
-        <ol>
-          <li data-i18n="puriShoot">カメラ画面を右にスワイプしてPURIへ。友達を招待して撮影し、使う写真を投票で選びます。</li>
-          <li data-i18n="puriDecorate">ペンやステッカーで一緒に飾ります。完成したら印刷口をタップして受け取れます。</li>
-        </ol>
-      </div>
-      <div class="guide-screens">
-        <a class="screen" href="assets/screens/puri-editing-ja.webp" target="_blank" rel="noopener" data-screen="puri-editing"><img src="assets/screens/puri-editing-ja.webp" width="780" height="1696" alt="PURIの落書き画面。プリの下にペンやステッカーのツールが並んでいます。" data-alt="altPuriEdit" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <a class="screen" href="assets/screens/puri-print-ja.webp" target="_blank" rel="noopener" data-screen="puri-print"><img src="assets/screens/puri-print-ja.webp" width="780" height="1696" alt="PURIの完成画面。印刷口から完成したプリが出ています。" data-alt="altPuriPrint" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-      </div>
-    </article>
+  <section class="hunt" id="how" aria-labelledby="hunt-title">
+    <div class="hunt-art">
+      <img class="photo" src="assets/home/pudding-photo.webp" width="900" height="900" alt="チェック柄の前で撮ったプリンの写真。" data-alt="altPhoto" loading="lazy">
+      <img class="cut" src="assets/home/pudding.webp" width="542" height="540" alt="白いフチのステッカーになったプリン。" data-alt="altSticker" loading="lazy">
+    </div>
+    <div class="copy">
+      <h2 id="hunt-title" data-i18n="stickerTitle"><span class="ph">撮ったら、</span><span class="ph">ステッカー。</span></h2>
+      <p data-i18n="stickerShoot">撮影画面でカメラのアイコンを選ぶと、ステッカーハントに。好きなものを撮ります。</p>
+      <p data-i18n="stickerSave">切り抜き結果を確認し、「ステッカーを保存」をタップ。ギャラリーの「Sticker」から選べます。</p>
+    </div>
   </section>
 
-  <section class="feature-section" id="features" aria-labelledby="features-title">
-    <h2 id="features-title" data-i18n="navFeatures">できること</h2>
-    <div class="feature-grid">
-      <article class="feature-card feature-today">
-        <a class="screen" href="assets/screens/today-ja.webp" target="_blank" rel="noopener" data-screen="today"><img src="assets/screens/today-ja.webp" width="780" height="1696" alt="Todayのフレンドの投稿写真一覧。" data-alt="altToday" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <div class="feature-copy">
-          <h3>Today</h3>
-          <p data-i18n="todayDetail">好きな色でその日に撮った写真や、完成したプリを投稿。自分の投稿の有無にかかわらず、相互フレンドの今日の投稿を見られます。</p>
-        </div>
+  <section class="book" aria-labelledby="book-title">
+    <div class="copy">
+      <h2 id="book-title" data-i18n="bookTitle"><span class="ph">好きが集まる、</span><span class="ph">ステッカー帳。</span></h2>
+      <p data-i18n="giftsDetail">作ったステッカーを相互フレンドに配布。受け取ったステッカーはギャラリーの「Gifts」にまとまり、PURIでも使えます。</p>
+    </div>
+    <div class="sheet" id="sheet" aria-hidden="true"></div>
+  </section>
+
+  <section class="puri" aria-labelledby="puri-title">
+    <div class="copy">
+      <h2 id="puri-title" data-i18n="puriTitle"><span class="ph">友達と、</span><span class="ph">プリを撮ろう。</span></h2>
+      <p data-i18n="puriShoot">カメラ画面を右にスワイプしてPURIへ。友達を招待して撮影し、使う写真を投票で選びます。</p>
+      <p data-i18n="puriDecorate">ペンやステッカーで一緒に飾ります。完成したら印刷口をタップして受け取れます。</p>
+    </div>
+    <div class="puri-art">
+      <img class="booth" src="assets/home/booth.webp" width="1070" height="1448" alt="水色のプリ機。" data-alt="altBooth" loading="lazy">
+      <img class="walkers" src="assets/home/walkers.webp" width="600" height="576" alt="プリ機に向かう猫とネズミのうしろ姿。" data-alt="altWalkers" loading="lazy">
+      <img class="print" src="assets/home/print.webp" width="738" height="824" alt="ステッカーと落書きで飾った、4コマの完成したプリ。" data-alt="altPrint" loading="lazy">
+    </div>
+  </section>
+
+  <section class="more" id="features" aria-labelledby="more-title">
+    <h2 id="more-title" data-i18n="moreTitle"><span class="ph">撮ったあとも、</span><span class="ph">たのしい。</span></h2>
+    <div class="shelf" tabindex="0" role="group" aria-labelledby="more-title">
+      <article>
+        <a href="assets/screens/today-ja.webp" target="_blank" rel="noopener" data-screen="today"><img src="assets/screens/today-ja.webp" width="780" height="1696" alt="Todayのフレンドの投稿写真一覧。" data-alt="altToday" loading="lazy"></a>
+        <h3>Today</h3>
+        <p data-i18n="todayDetail">好きな色でその日に撮った写真や、完成したプリを投稿。自分の投稿の有無にかかわらず、相互フレンドの今日の投稿を見られます。</p>
       </article>
-      <article class="feature-card feature-gifts-detail">
-        <a class="screen" href="assets/screens/gifts-detail-ja.webp" target="_blank" rel="noopener" data-screen="gifts-detail"><img src="assets/screens/gifts-detail-ja.webp" width="780" height="1696" alt="Giftsの詳細画面。ステッカーのプレビューと受け取りボタンが表示されています。" data-alt="altGifts" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <div class="feature-copy">
-          <h3>Gifts</h3>
-          <p data-i18n="giftsDetail">作ったステッカーを相互フレンドに配布。受け取ったステッカーはギャラリーに入り、PURIなどで使えます。</p>
-        </div>
+      <article>
+        <a href="assets/screens/rooms-ja.webp" target="_blank" rel="noopener" data-screen="rooms"><img src="assets/screens/rooms-ja.webp" width="780" height="1696" alt="Roomsの一覧。ルーム作成と参加中のルームが表示されています。" data-alt="altRooms" loading="lazy"></a>
+        <h3>Rooms</h3>
+        <p data-i18n="roomsDetail">ルームを作って友達を招待し、一緒に色を探します。撮影が終わると、参加者同士で写真を見られます。</p>
       </article>
-      <article class="feature-card feature-rooms">
-        <a class="screen" href="assets/screens/rooms-ja.webp" target="_blank" rel="noopener" data-screen="rooms"><img src="assets/screens/rooms-ja.webp" width="780" height="1696" alt="Roomsの一覧。ルーム作成と参加中のルームが表示されています。" data-alt="altRooms" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <div class="feature-copy">
-          <h3>Rooms</h3>
-          <p data-i18n="roomsDetail">ルームを作って友達を招待し、一緒に色を探します。撮影が終わると、参加者同士で写真を見られます。</p>
-        </div>
+      <article>
+        <a href="assets/screens/works-ja.webp" target="_blank" rel="noopener" data-screen="works"><img src="assets/screens/works-ja.webp" width="780" height="1696" alt="Worksのカレンダー。日付ごとに作品や受け取りが表示されています。" data-alt="altWorks" loading="lazy"></a>
+        <h3>Works</h3>
+        <p data-i18n="worksDetail">Todayの自動コラージュは翌朝に、PURIの作品は撮影後に。届いた作品をカレンダーで振り返れます。</p>
       </article>
-      <article class="feature-card feature-works">
-        <a class="screen" href="assets/screens/works-ja.webp" target="_blank" rel="noopener" data-screen="works"><img src="assets/screens/works-ja.webp" width="780" height="1696" alt="Worksのカレンダー。日付ごとに作品や受け取りが表示されています。" data-alt="altWorks" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <div class="feature-copy">
-          <h3>Works</h3>
-          <p data-i18n="worksDetail">Todayの自動コラージュは翌朝に、PURIの作品は撮影後に。届いた作品をカレンダーで振り返れます。</p>
-        </div>
-      </article>
-      <article class="feature-card feature-collage-background">
-        <a class="screen" href="assets/screens/collage-background-ja.webp" target="_blank" rel="noopener" data-screen="collage-background"><img src="assets/screens/collage-background-ja.webp" width="780" height="1696" alt="Y2Kスキンのコラージュ背景画面。写真の見本と背景・シェイプ・枠の選択肢が表示されています。" data-alt="altCollage" loading="lazy"><span class="screen-zoom" aria-hidden="true">↗</span></a>
-        <div class="feature-copy">
-          <h3 data-i18n="collageTitle">コラージュとY2K</h3>
-          <p data-i18n="collageDetail">コラージュのシェイプや背景色を選んで、自分好みに。Y2Kスキンでは、リキッドメタルやホログラムの枠で飾れます。</p>
-        </div>
+      <article>
+        <a href="assets/screens/collage-background-ja.webp" target="_blank" rel="noopener" data-screen="collage-background"><img src="assets/screens/collage-background-ja.webp" width="780" height="1696" alt="Y2Kスキンのコラージュ背景画面。写真の見本と背景・シェイプ・枠の選択肢が表示されています。" data-alt="altCollage" loading="lazy"></a>
+        <h3 data-i18n="collageTitle">コラージュとY2K</h3>
+        <p data-i18n="collageDetail">コラージュのシェイプや背景色を選んで、自分好みに。Y2Kスキンでは、リキッドメタルやホログラムの枠で飾れます。</p>
       </article>
     </div>
-    <p class="access-note" data-i18n="access">撮影・編集はサインイン不要です。友達と共有するときはAppleでサインインします。</p>
+    <p class="fine"><span data-i18n="access">撮影・編集はサインイン不要です。友達と共有するときはAppleでサインインします。</span><br><span data-i18n="availability">ステッカー、Today、PURIなどの共有機能は、対応するテスト版の画面を紹介しています。</span></p>
   </section>
 </main>
-<footer class="site-footer"><a class="footer-brand" href="./">Catchue<span aria-hidden="true">✦</span></a><div class="footer-links"><a href="privacy/?lang=ja" data-i18n="privacy">プライバシーポリシー</a><a href="mailto:catchue.app@gmail.com" data-i18n="navContact">お問い合わせ</a><a href="?lang=en" id="language-link" lang="en">English</a></div><small>© Catchue</small></footer>
-</div>
+<footer>
+  <img class="pair" src="assets/home/pair.webp" width="266" height="176" alt="" loading="lazy">
+  <div class="foot">
+    <a class="footer-brand" href="./">Catchue</a>
+    <div class="footer-links"><a href="privacy/?lang=ja" data-i18n="privacy">プライバシーポリシー</a><a href="mailto:catchue.app@gmail.com" data-i18n="navContact">お問い合わせ</a><a href="?lang=en" id="language-link" lang="en">English</a></div>
+    <small>© Catchue</small>
+  </div>
+</footer>
 </body>
 </html>
